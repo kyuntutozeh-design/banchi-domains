@@ -1,26 +1,219 @@
-@import "tailwindcss";
+/* ===========================
+   RESET
+=========================== */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b5ed7;
+  padding: 20px 80px;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ffd54f;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero {
+  background: linear-gradient(135deg, #0b5ed7, #084298);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   DOMAIN SEARCH
+=========================== */
+
+.domain-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.domain-search input {
+  flex: 1;
+  padding: 18px 20px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  font-size: 18px;
+  outline: none;
+}
+
+.domain-search button {
+  background: #ff6b00;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.domain-search button:hover {
+  background: #e65c00;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .domain-search {
+    flex-direction: column;
+  }
+
+  .domain-search input,
+  .domain-search button {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .domain-search button {
+    margin-top: 10px;
+  }
+}/* ===========================
+   PRICING
+=========================== */
+
+.pricing {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.pricing h2 {
+  font-size: 42px;
+  color: #0b5ed7;
+  margin-bottom: 15px;
+}
+
+.pricing p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.pricing-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.price-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.price-card:hover {
+  transform: translateY(-8px);
+}
+
+.price-card h3 {
+  font-size: 28px;
+  color: #0b5ed7;
+  margin-bottom: 15px;
+}
+
+.price-card h1 {
+  font-size: 42px;
+  color: #ff6b00;
+  margin-bottom: 25px;
+}
+
+.price-card button {
+  background: #0b5ed7;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.price-card button:hover {
+  background: #084298;
 }
