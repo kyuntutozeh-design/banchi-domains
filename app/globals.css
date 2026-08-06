@@ -1821,4 +1821,108 @@ HOSTING HERO
     font-size:20px;
     line-height:1.8;
     margin-bottom:40px;
+}/* ===========================
+   SSL PLANS
+=========================== */
+
+.pricing-section {
+  padding: 80px 8%;
+  background: #f8fbff;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 2.3rem;
+  color: #0b5ed7;
+  margin-bottom: 15px;
+}
+
+.section-title p {
+  color: #666;
+  max-width: 700px;
+  margin: auto;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.pricing-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+}
+
+.pricing-card h3 {
+  color: #0b5ed7;
+  margin-bottom: 15px;
+}
+
+.pricing-card h1 {
+  font-size: 2.5rem;
+  color: #111;
+  margin: 15px 0;
+}
+
+.pricing-card span {
+  color: #777;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0;
+}
+
+.pricing-card ul li {
+  margin: 12px 0;
+  color: #444;
+}
+
+.pricing-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0b5ed7;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.pricing-card button:hover {
+  background: #084298;
+}
+
+.pricing-card.featured {
+  border: 3px solid #0b5ed7;
+  transform: scale(1.05);
+}
+
+.popular-tag {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0b5ed7;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: bold;
 }
