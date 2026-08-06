@@ -1,34 +1,60 @@
+"use client";
+
+import Link from "next/link";
+
 export default function Navbar() {
   return (
-    <nav
-      style={{
-        background: "#0d47a1",
-        color: "white",
-        padding: "20px 40px",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-      }}
-    >
-      <h2>Banchi Domains</h2>
+    <nav className="navbar">
 
-      <div style={{ display: "flex", gap: "20px" }}>
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>
-          Home
-        </a>
-
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>
-          Domains
-        </a>
-
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>
-          Hosting
-        </a>
-
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>
-          Contact
-        </a>
+      {/* Logo */}
+      <div className="logo">
+        🌐 <span>Banchi Domains</span>
       </div>
+
+      {/* Navigation */}
+      <ul className="nav-links">
+        <li>
+          <Link href="/">Home</Link>
+        </li>
+
+        <li>
+          <Link href="/domains">Domains</Link>
+        </li>
+
+        <li>
+          <Link href="/hosting">Hosting</Link>
+        </li>
+
+        <li>
+          <Link href="/email">Email</Link>
+        </li>
+
+        <li>
+          <Link href="/ssl">SSL</Link>
+        </li>
+
+        <li>
+          <Link href="/support">Support</Link>
+        </li>
+      </ul>
+
+      {/* Buttons */}
+      <div className="nav-buttons">
+
+        <Link href="/login">
+          <button className="login-btn">
+            Login
+          </button>
+        </Link>
+
+        <Link href="/register">
+          <button className="register-btn">
+            Register
+          </button>
+        </Link>
+
+      </div>
+
     </nav>
   );
 }
