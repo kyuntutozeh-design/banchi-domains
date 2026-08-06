@@ -1786,3 +1786,39 @@ DOMAIN CTA
     gap:20px;
     flex-wrap:wrap;
 }
+/*=====================================
+HOSTING HERO
+=====================================*/
+
+.hosting-hero{
+    background:linear-gradient(135deg,#0b5ed7,#084298);
+    color:white;
+    text-align:center;
+    padding:120px 8%;
+}
+
+.hosting-hero-content{
+    max-width:900px;
+    margin:auto;
+}
+
+.hosting-badge{
+    display:inline-block;
+    background:rgba(255,255,255,.15);
+    padding:10px 22px;
+    border-radius:30px;
+    margin-bottom:25px;
+    font-weight:bold;
+}
+
+.hosting-hero h1{
+    font-size:60px;
+    margin-bottom:25px;
+    line-height:1.2;
+}
+
+.hosting-hero p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
